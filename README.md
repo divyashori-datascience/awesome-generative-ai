@@ -281,6 +281,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Agent Skills](https://agentskills.io) - Open format and reference SDK for packaging reusable capabilities and expertise for AI agents. [#opensource](https://github.com/agentskills/agentskills)
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - A framework for building multi-agent AI systems with workflows, tool integrations, and memory. #opensource
 
+- [AfrexAI Skills](https://afrexai-cto.github.io/agent-setup/) - 13 free OpenClaw agent skills for business automation: cold emails, SEO, CRM, prospecting, and more. [Revenue Calculator](https://afrexai-cto.github.io/ai-revenue-calculator/) | [Context Packs](https://afrexai-cto.github.io/context-packs/)
 ### Custom assistants
 
 - [Poe](https://poe.com/) - Poe gives access to a variety of bots.
