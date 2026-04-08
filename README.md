@@ -69,6 +69,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Qwen](https://chat.qwenlm.ai/) - Qwen chatbot with image generation, document processing, web search integration, video understanding, etc.
 - [Le Chat](https://chat.mistral.ai/) - Chat with Mistral AI's cutting-edge language models.
 
+- [Glio](https://glio.io/) - Unified API for 50+ AI models — Kling, Sora2, Veo3, Suno, ElevenLabs. Pay-per-use, no subscriptions.
+
 ### Custom interfaces
 
 - [LibreChat](https://librechat.ai/) - LibreChat is a free and open-source chat interface for assistant AIs. [#opensource](https://github.com/danny-avila/LibreChat).
